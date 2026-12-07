@@ -1,0 +1,7 @@
+:HL["/novum-demo/_next/static/chunks/32qaeh2vyjid1.css","style"]
+:HC["/",""]
+:HL["/novum-demo/_next/static/chunks/03hdqzhiforqy.css","style"]
+:HL["/novum-demo/_next/static/chunks/23lxgcx7dfnkr.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"size-guide","h":96,"c":"$Q2"}]]
+0:{"b":"xs6yrhLvAmSE4zqqhZFXn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

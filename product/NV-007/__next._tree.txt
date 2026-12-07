@@ -1,0 +1,9 @@
+:HL["/novum-demo/_next/static/chunks/32qaeh2vyjid1.css","style"]
+:HC["/",""]
+:HL["/novum-demo/_next/static/chunks/0bzson6s-nwq8.css","style"]
+:HL["/novum-demo/_next/static/chunks/0odg6-w9smoae.css","style"]
+:HL["/novum-demo/_next/static/chunks/23lxgcx7dfnkr.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"NV-007","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"product","h":96,"c":"$Q2"}]]
+0:{"b":"xs6yrhLvAmSE4zqqhZFXn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

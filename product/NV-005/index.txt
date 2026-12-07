@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/novum-demo/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/novum-demo/_next/static/chunks/3zt_16xndew4w.js"
+6:I[22016,["$2","$5"],""]
+c:I[97367,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
+15:I[68027,["$2"],"default",1]
+:HL["/novum-demo/_next/static/chunks/32qaeh2vyjid1.css","style"]
+:HC["/",""]
+:HL["/novum-demo/_next/static/chunks/0bzson6s-nwq8.css","style"]
+:HL["/novum-demo/_next/static/chunks/0odg6-w9smoae.css","style"]
+:HL["/novum-demo/_next/static/chunks/23lxgcx7dfnkr.css","style"]
+8:X
+a:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lb",[["$","link","0",{"rel":"stylesheet","href":"/novum-demo/_next/static/chunks/0bzson6s-nwq8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/novum-demo/_next/static/chunks/0odg6-w9smoae.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/novum-demo/_next/static/chunks/1dx6ty-60qn_d.js","async":true,"nonce":"$undefined"}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"id","t":"d","k":"NV-005","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qa"}]]
+7:[["children",{"s":"product","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","product","NV-005",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/novum-demo/_next/static/chunks/32qaeh2vyjid1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/novum-demo/_next/static/chunks/3qfy96eoyh-ek.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fa","dir":"rtl","data-scroll-behavior":"smooth","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"missing-page","children":[["$","header",null,{"children":[["$","$L6",null,{"href":"/","className":"missing-logo","aria-label":"نووم، صفحه اصلی","children":["NOVUM",["$","span",null,{"children":"."}]]}],["$","$L6",null,{"href":"/","children":"بازگشت به فروشگاه"}]]}],["$","section",null,{"children":[["$","div",null,{"className":"missing-copy","children":[["$","span",null,{"className":"missing-kicker","children":"NOVUM / LOST & FOUND"}],["$","h1",null,{"children":["گاهی مسیرها",["$","br",null,{}],["$","em",null,{"children":"عوض می‌شوند."}]]}],["$","p",null,{"children":"صفحه‌ای که دنبالش هستید پیدا نشد. شاید آدرس تغییر کرده باشد؛ می‌توانید دوباره از کالکشن شروع کنید."}],["$","$L6",null,{"className":"missing-action","href":"/#collection","children":"دیدن کالکشن"}]]}],["$","div",null,{"className":"missing-art","children":[["$","span",null,{"children":"THE NOVUM EDIT"}],["$","strong",null,{"children":["404",["$","span",null,{"children":"."}]]}],["$","small",null,{"children":"LET’S FIND A NEW DIRECTION"}]]}]]}],["$","footer",null,{"children":"پوشاک مردانه، برای انتخاب‌های هر روز."}]]}],[["$","link","0",{"rel":"stylesheet","href":"/novum-demo/_next/static/chunks/23lxgcx7dfnkr.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":"$L14"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$15",[["$","link","0",{"rel":"stylesheet","href":"/novum-demo/_next/static/chunks/32qaeh2vyjid1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"xs6yrhLvAmSE4zqqhZFXn"}
+16:"/novum-demo/_next/static/chunks/1dx6ty-60qn_d.js"
+17:I[24926,["$2","$16"],"default"]
+8:C
+b:["$","$d",null,{"fallback":["$","main",null,{"className":"live-page live-state","children":"در حال دریافت اطلاعات…"}],"children":["$","$L17",null,{"productId":"NV-005"}]}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+e:null
+14:[["$","title","0",{"children":"NOVUM — انتخاب تازه برای ویترین شما"}],["$","meta","1",{"name":"description","content":"کانسپت فروشگاه عمده پوشاک مردانه نووم؛ طراحی پیشنهادی برای بررسی."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"name":"darkreader-lock","content":"true"}]]
